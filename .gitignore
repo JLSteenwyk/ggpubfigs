@@ -6,3 +6,9 @@ audit_results/
 *.Rcheck/
 *.tar.gz
 Rplots.pdf
+
+# OS, editor, and build artifacts
+.DS_Store
+.Rhistory
+.Rapp.history
+docs/_build/
