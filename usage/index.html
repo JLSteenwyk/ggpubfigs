@@ -230,7 +230,7 @@ people. Color palettes are named using the following scheme: <em>identifier</em>
 <p><strong>Discrete usage example</strong></p>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">mtcars</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="nf">factor</span><span class="p">(</span><span class="n">carb</span><span class="p">),</span><span class="w"> </span><span class="n">fill</span><span class="o">=</span><span class="nf">factor</span><span class="p">(</span><span class="n">cyl</span><span class="p">)))</span><span class="w"> </span><span class="o">+</span>
 <span class="w">  </span><span class="nf">geom_bar</span><span class="p">()</span><span class="w"> </span><span class="o">+</span>
-<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">&quot;contrast_three&quot;</span><span class="p">))</span>
+<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">"contrast_three"</span><span class="p">))</span>
 </pre></div>
 </div>
 <a class="reference internal image-reference" href="../_images/contrast_three.png"><img alt="../_images/contrast_three.png" class="align-center" src="../_images/contrast_three.png" style="width: 55%;" />
@@ -239,7 +239,7 @@ people. Color palettes are named using the following scheme: <em>identifier</em>
 <div class="line"><br /></div>
 </div>
 <p><strong>Continuous usage example</strong></p>
-<div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="n">pal</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">&quot;contrast_three&quot;</span><span class="p">,</span><span class="w"> </span><span class="m">50</span><span class="p">,</span><span class="w"> </span><span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;continuous&quot;</span><span class="p">)</span>
+<div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="n">pal</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">"contrast_three"</span><span class="p">,</span><span class="w"> </span><span class="m">50</span><span class="p">,</span><span class="w"> </span><span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"continuous"</span><span class="p">)</span>
 <span class="nf">image</span><span class="p">(</span><span class="n">volcano</span><span class="p">,</span><span class="w"> </span><span class="n">col</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pal</span><span class="p">)</span>
 </pre></div>
 </div>

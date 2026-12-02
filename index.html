@@ -94,7 +94,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 </div>
 <p><strong>Install</strong></p>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="c1"># install</span>
-<span class="n">devtools</span><span class="o">::</span><span class="nf">install_github</span><span class="p">(</span><span class="s">&quot;JLSteenwyk/ggpubfigs&quot;</span><span class="p">)</span>
+<span class="n">devtools</span><span class="o">::</span><span class="nf">install_github</span><span class="p">(</span><span class="s">"JLSteenwyk/ggpubfigs"</span><span class="p">)</span>
 <span class="c1"># load</span>
 <span class="nf">library</span><span class="p">(</span><span class="n">ggpubfigs</span><span class="p">)</span>
 </pre></div>
@@ -105,7 +105,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 <p><strong>Example 1: ito_seven + theme_big_simple</strong></p>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">mtcars</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="nf">factor</span><span class="p">(</span><span class="n">carb</span><span class="p">),</span><span class="w"> </span><span class="n">fill</span><span class="o">=</span><span class="nf">factor</span><span class="p">(</span><span class="n">cyl</span><span class="p">)))</span><span class="w"> </span><span class="o">+</span>
 <span class="w">  </span><span class="nf">geom_bar</span><span class="p">()</span><span class="w"> </span><span class="o">+</span>
-<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">&quot;ito_seven&quot;</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
+<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">"ito_seven"</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
 <span class="w">  </span><span class="nf">theme_big_simple</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -118,7 +118,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 <p><strong>Example 2: bright_seven + theme_big_grid</strong></p>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">mtcars</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="nf">factor</span><span class="p">(</span><span class="n">carb</span><span class="p">),</span><span class="w"> </span><span class="n">fill</span><span class="o">=</span><span class="nf">factor</span><span class="p">(</span><span class="n">cyl</span><span class="p">)))</span><span class="w"> </span><span class="o">+</span>
 <span class="w">  </span><span class="nf">geom_bar</span><span class="p">()</span><span class="w"> </span><span class="o">+</span>
-<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">&quot;bright_seven&quot;</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
+<span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">"bright_seven"</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
 <span class="w">  </span><span class="nf">theme_big_grid</span><span class="p">()</span>
 </pre></div>
 </div>
