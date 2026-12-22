@@ -197,3 +197,12 @@ epub_exclude_files = ["search.html"]
 # -- Setup -------------------------------------------------
 def setup(app):
     app.add_css_file("custom.css")
+    # Only the hosted docs should load the shared GA4 configuration.
+    app.add_js_file(
+        None,
+        body="""if (location.hostname === 'jlsteenwyk.com') {
+  const tag = document.createElement('script');
+  tag.src = 'https://jlsteenwyk.com/assets/js/analytics.js';
+  document.head.appendChild(tag);
+}""",
+    )
