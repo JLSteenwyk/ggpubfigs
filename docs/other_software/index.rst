@@ -1,12 +1,15 @@
 .. _other_software:
 
 
-Other software
-==============
+Related tools for scientific figures
+====================================
 
-^^^^^
+ggpubfigs works with ggplot2 in R. These tools cover other parts of making a figure.
 
-We are grateful that you are exploring our software! If this software is of interest
-to you, our other software will likely be too. Please follow this
-`link <https://jlsteenwyk.com/software.html>`_
-to see other software we have developed!
+`pypubfigs <https://github.com/JLSteenwyk/pypubfigs>`__
+   Brings the ggpubfigs themes and palettes to Matplotlib and seaborn in Python.
+
+`Iris <https://jlsteenwyk.com/iris/>`__
+   Helps scientists make figures, illustrations and graphical abstracts.
+
+Browse the `full software directory <https://jlsteenwyk.com/software.html>`__.

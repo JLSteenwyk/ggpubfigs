@@ -1,0 +1,32 @@
+{% extends "!layout.html" %}
+
+{% block htmltitle %}
+{% if heading %}<title>{{ heading|striptags|e }}</title>{% else %}{{ super() }}{% endif %}
+{% endblock %}
+
+{% block extrahead %}
+{{ super() }}
+<link rel="sitemap" type="application/xml" href="{{ pathto('sitemap.xml', 1) }}">
+<link rel="help" type="text/plain" href="{{ pathto('llms.txt', 1) }}" title="{{ project|e }} documentation index">
+{% if structured %}
+{% if summary %}
+<meta name="description" content="{{ summary|e }}">
+<meta property="og:description" content="{{ summary|e }}">
+{% endif %}
+<meta property="og:title" content="{{ heading|striptags|e }}">
+<meta property="og:site_name" content="{{ project|e }}">
+<meta property="og:url" content="{{ pageurl|e }}">
+<meta property="og:type" content="{{ 'website' if pagename == master_doc else 'article' }}">
+{% if social_image %}
+<meta property="og:image" content="{{ social_image|e }}">
+<meta property="og:image:alt" content="{{ social_image_alt|e }}">
+{% endif %}
+<meta name="twitter:card" content="summary">
+{% if pagename == master_doc %}
+<link rel="describedby" type="application/ld+json" href="software.jsonld">
+{% endif %}
+<script type="application/ld+json">{{ structured | tojson }}</script>
+{% elif pagename in ('search', 'genindex') %}
+<meta name="robots" content="noindex,follow">
+{% endif %}
+{% endblock %}
