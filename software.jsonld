@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "@id": "https://jlsteenwyk.com/ggpubfigs/#software",
+  "name": "ggpubfigs",
+  "url": "https://jlsteenwyk.com/ggpubfigs/",
+  "description": "ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.",
+  "applicationCategory": "ScienceApplication",
+  "codeRepository": "https://github.com/JLSteenwyk/ggpubfigs",
+  "isAccessibleForFree": true,
+  "maintainer": {
+    "@type": "Person",
+    "@id": "https://jlsteenwyk.com/#person",
+    "name": "Jacob L. Steenwyk",
+    "url": "https://jlsteenwyk.com/"
+  },
+  "programmingLanguage": "R",
+  "license": "https://github.com/JLSteenwyk/ggpubfigs/blob/master/LICENSE.md",
+  "citation": "https://doi.org/10.1128/MRA.00871-21",
+  "image": "https://jlsteenwyk.com/ggpubfigs/_static/img/logo.png"
+}

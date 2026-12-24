@@ -3,7 +3,7 @@ About
 
 ^^^^^
 
-**ggpubfigs** was developed by `Jacob L. Steenwyk <https://jlsteenwyk.github.io/>`_ to
+**ggpubfigs** was developed by `Jacob L. Steenwyk <https://jlsteenwyk.com/>`_ to
 provide publication-ready ggplot2 themes and colorblind-friendly color palettes for the
 life sciences.
 
@@ -19,7 +19,7 @@ The Developers
 
 ^^^^^
 
-ggpubfigs is developed and maintained by `Jacob L. Steenwyk <https://jlsteenwyk.github.io/>`_.
+ggpubfigs is developed and maintained by `Jacob L. Steenwyk <https://jlsteenwyk.com/>`_.
 
 |
 
@@ -27,13 +27,10 @@ ggpubfigs is developed and maintained by `Jacob L. Steenwyk <https://jlsteenwyk.
 
 |GoogleScholarSteenwyk| |GitHubSteenwyk| |TwitterSteenwyk|
 
-`Jacob L. Steenwyk <https://jlsteenwyk.github.io/>`_ is an Assistant Professor in the
-`Department of Ecology, Evolution, and Organismal Biology <https://eeob.osu.edu/>`_ at
-`The Ohio State University <https://www.osu.edu/>`_. His research foci include understanding
-the parameters that influence genome stability, the genomics of microbial domestication, and
-the evolution of pathogenicity. Beyond research, Steenwyk aims to make education more accessible
-through diverse avenues of community engagement. Find out more information at his
-`personal website <http://jlsteenwyk.github.io/>`_.
+`Jacob L. Steenwyk <https://jlsteenwyk.com/>`__ is an independent researcher. An
+evolutionary biologist and bioinformatician, Steenwyk studies genome evolution, evaluates
+AI for science and builds open-source research tools. Find publications, software and contact details on the
+`Steenwyk website <https://jlsteenwyk.com/>`__.
 
 .. |JLSteenwyk| image:: ../_static/img/Steenwyk.jpg
    :width: 35%
@@ -58,7 +55,7 @@ More Team Members
 ^^^^^
 
 ggpubfigs has been made possible by other key personnel including `Antonis Rokas
-<https://as.vanderbilt.edu/rokaslab/>`_.
+<https://lab.vanderbilt.edu/rokaslab/>`_.
 
 |
 
@@ -66,14 +63,14 @@ ggpubfigs has been made possible by other key personnel including `Antonis Rokas
 
 |GoogleScholarRokas| |TwitterRokas|
 
-`Antonis Rokas <https://as.vanderbilt.edu/rokaslab/>`_ is the Cornelius Vanderbilt Chair in
+`Antonis Rokas <https://lab.vanderbilt.edu/rokaslab/>`_ is the Cornelius Vanderbilt Chair in
 Biological Sciences and Director of the `Evolutionary Studies Initiative
 <https://www.vanderbilt.edu/evolution/>`_ at `Vanderbilt University <https://www.vanderbilt.edu/>`_.
 Research in his laboratory focuses on the study of the DNA record to gain insight into the patterns and
 processes of evolution. Using a combination of computational and experimental approaches, his lab's current
 research aims to understand the molecular foundations of the fungal lifestyle, the reconstruction of the
 tree of life, and the evolution of human pregnancy. Find out more information at his
-`laboratory's website <https://as.vanderbilt.edu/rokaslab/>`_.
+`laboratory's website <https://lab.vanderbilt.edu/rokaslab/>`_.
 
 .. |ARokas| image:: ../_static/img/Rokas.jpeg
    :width: 35%

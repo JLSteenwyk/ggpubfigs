@@ -6,13 +6,15 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Usage &mdash; ggpubfigs  documentation</title>
+<title>ggplot2 themes and color palettes — ggpubfigs</title>
+
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=b745eb55" />
 
   
     <link rel="shortcut icon" href="../_static/logo.png"/>
+    <link rel="canonical" href="https://jlsteenwyk.com/ggpubfigs/usage/" />
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=5929fcd5"></script>
@@ -27,7 +29,28 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Change log" href="../change_log/index.html" />
-    <link rel="prev" title="About" href="../about/index.html" /> 
+    <link rel="prev" title="About" href="../about/index.html" />
+ 
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<link rel="help" type="text/plain" href="../llms.txt" title="ggpubfigs documentation index">
+
+
+<meta name="description" content="Compare ggpubfigs themes such as theme_simple() and theme_big_grid() on scatterplots and histograms, then apply palettes with friendly_pal().">
+<meta property="og:description" content="Compare ggpubfigs themes such as theme_simple() and theme_big_grid() on scatterplots and histograms, then apply palettes with friendly_pal().">
+
+<meta property="og:title" content="ggplot2 themes and color palettes — ggpubfigs">
+<meta property="og:site_name" content="ggpubfigs">
+<meta property="og:url" content="https://jlsteenwyk.com/ggpubfigs/usage/">
+<meta property="og:type" content="article">
+
+<meta property="og:image" content="https://jlsteenwyk.com/ggpubfigs/_static/img/logo.png">
+<meta property="og:image:alt" content="ggpubfigs logo">
+
+<meta name="twitter:card" content="summary">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@id": "https://jlsteenwyk.com/ggpubfigs/#software", "name": "ggpubfigs", "url": "https://jlsteenwyk.com/ggpubfigs/"}, "description": "Compare ggpubfigs themes such as theme_simple() and theme_big_grid() on scatterplots and histograms, then apply palettes with friendly_pal().", "headline": "ggplot2 themes and color palettes \u2014 ggpubfigs", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "ggpubfigs documentation", "url": "https://jlsteenwyk.com/ggpubfigs/"}, "url": "https://jlsteenwyk.com/ggpubfigs/usage/"}</script>
+
+
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -65,7 +88,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../change_log/index.html">Change log</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../other_software/index.html">Other software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_software/index.html">Related tools for scientific figures</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../frequently_asked_questions/index.html">FAQ</a></li>
 </ul>
 
@@ -107,12 +130,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_grid</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/grid.png"><img alt="../_images/grid.png" class="align-center" src="../_images/grid.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/grid.png"><img alt="Scatterplot of iris sepal length and petal width using theme_grid()" class="align-center" src="../_images/grid.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_grid</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/grid_histo.png"><img alt="../_images/grid_histo.png" class="align-center" src="../_images/grid_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/grid_histo.png"><img alt="Histogram of iris sepal length by species using theme_grid()" class="align-center" src="../_images/grid_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -121,12 +144,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_big_grid</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/big_grid.png"><img alt="../_images/big_grid.png" class="align-center" src="../_images/big_grid.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/big_grid.png"><img alt="Scatterplot of iris sepal length and petal width using theme_big_grid()" class="align-center" src="../_images/big_grid.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_big_grid</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/big_grid_histo.png"><img alt="../_images/big_grid_histo.png" class="align-center" src="../_images/big_grid_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/big_grid_histo.png"><img alt="Histogram of iris sepal length by species using theme_big_grid()" class="align-center" src="../_images/big_grid_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -135,12 +158,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_simple</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/simple.png"><img alt="../_images/simple.png" class="align-center" src="../_images/simple.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/simple.png"><img alt="Scatterplot of iris sepal length and petal width using theme_simple()" class="align-center" src="../_images/simple.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_simple</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/simple_histo.png"><img alt="../_images/simple_histo.png" class="align-center" src="../_images/simple_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/simple_histo.png"><img alt="Histogram of iris sepal length by species using theme_simple()" class="align-center" src="../_images/simple_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -149,12 +172,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_big_simple</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/big_simple.png"><img alt="../_images/big_simple.png" class="align-center" src="../_images/big_simple.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/big_simple.png"><img alt="Scatterplot of iris sepal length and petal width using theme_big_simple()" class="align-center" src="../_images/big_simple.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_big_simple</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/big_simple_histo.png"><img alt="../_images/big_simple_histo.png" class="align-center" src="../_images/big_simple_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/big_simple_histo.png"><img alt="Histogram of iris sepal length by species using theme_big_simple()" class="align-center" src="../_images/big_simple_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -163,12 +186,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_grey</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/grey.png"><img alt="../_images/grey.png" class="align-center" src="../_images/grey.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/grey.png"><img alt="Scatterplot of iris sepal length and petal width using theme_grey()" class="align-center" src="../_images/grey.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_grey</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/grey_histo.png"><img alt="../_images/grey_histo.png" class="align-center" src="../_images/grey_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/grey_histo.png"><img alt="Histogram of iris sepal length by species using theme_grey()" class="align-center" src="../_images/grey_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -183,12 +206,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_black</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/black.png"><img alt="../_images/black.png" class="align-center" src="../_images/black.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/black.png"><img alt="Scatterplot of iris sepal length and petal width using theme_black()" class="align-center" src="../_images/black.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_black</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/black_histo.png"><img alt="../_images/black_histo.png" class="align-center" src="../_images/black_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/black_histo.png"><img alt="Histogram of iris sepal length by species using theme_black()" class="align-center" src="../_images/black_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -197,12 +220,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_blue</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/blue.png"><img alt="../_images/blue.png" class="align-center" src="../_images/blue.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/blue.png"><img alt="Scatterplot of iris sepal length and petal width using theme_blue()" class="align-center" src="../_images/blue.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_blue</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/blue_histo.png"><img alt="../_images/blue_histo.png" class="align-center" src="../_images/blue_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/blue_histo.png"><img alt="Histogram of iris sepal length by species using theme_blue()" class="align-center" src="../_images/blue_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -211,12 +234,12 @@
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">Petal.Width</span><span class="p">,</span><span class="w"> </span><span class="n">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_point</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_red</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/red.png"><img alt="../_images/red.png" class="align-center" src="../_images/red.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/red.png"><img alt="Scatterplot of iris sepal length and petal width using theme_red()" class="align-center" src="../_images/red.png" style="width: 55%;" />
 </a>
 <div class="highlight-R notranslate"><div class="highlight"><pre><span></span><span class="nf">ggplot</span><span class="p">(</span><span class="n">iris</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">Sepal.Length</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">geom_histogram</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">theme_red</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/red_histo.png"><img alt="../_images/red_histo.png" class="align-center" src="../_images/red_histo.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/red_histo.png"><img alt="Histogram of iris sepal length by species using theme_red()" class="align-center" src="../_images/red_histo.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -238,7 +261,7 @@ people. Color palettes are named using the following scheme: <em>identifier</em>
 <span class="w">  </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">friendly_pal</span><span class="p">(</span><span class="s">"contrast_three"</span><span class="p">))</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/contrast_three.png"><img alt="../_images/contrast_three.png" class="align-center" src="../_images/contrast_three.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/contrast_three.png"><img alt="Bar chart using the contrast_three palette" class="align-center" src="../_images/contrast_three.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>
@@ -248,7 +271,7 @@ people. Color palettes are named using the following scheme: <em>identifier</em>
 <span class="nf">image</span><span class="p">(</span><span class="n">volcano</span><span class="p">,</span><span class="w"> </span><span class="n">col</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">pal</span><span class="p">)</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="../_images/contrast_three_volcano.png"><img alt="../_images/contrast_three_volcano.png" class="align-center" src="../_images/contrast_three_volcano.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="../_images/contrast_three_volcano.png"><img alt="Volcano elevation map with a continuous version of the contrast_three palette" class="align-center" src="../_images/contrast_three_volcano.png" style="width: 55%;" />
 </a>
 <div class="line-block">
 <div class="line"><br /></div>

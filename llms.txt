@@ -1,0 +1,19 @@
+# ggpubfigs
+
+> ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.
+
+## Documentation
+
+- [ggpubfigs — Colorblind-friendly ggplot2 themes and palettes](https://jlsteenwyk.com/ggpubfigs/): ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.
+- [ggplot2 themes and color palettes — ggpubfigs](https://jlsteenwyk.com/ggpubfigs/usage/): Compare ggpubfigs themes such as theme_simple() and theme_big_grid() on scatterplots and histograms, then apply palettes with friendly_pal().
+- [ggpubfigs FAQ — Palettes, themes and installation](https://jlsteenwyk.com/ggpubfigs/frequently_asked_questions/): Are ggpubfigs palettes colorblind friendly? How do you make a continuous palette or adjust a theme? Find answers and installation help.
+- [About ggpubfigs — Purpose and developers](https://jlsteenwyk.com/ggpubfigs/about/): Learn why ggpubfigs pairs clean ggplot2 themes with colorblind-friendly palettes for the life sciences, and meet its developers.
+- [ggpubfigs release notes](https://jlsteenwyk.com/ggpubfigs/change_log/): Track changes to ggpubfigs themes and R compatibility, including the tableau_ten, glasbey_twelve, viridis_eight and cividis_eight palettes.
+- [Related tools for scientific figures — ggpubfigs](https://jlsteenwyk.com/ggpubfigs/other_software/): Use the ggpubfigs palettes in Python with pypubfigs, design scientific figures with Iris and find other open-source research software.
+
+## Software and citation
+
+- [Source code](https://github.com/JLSteenwyk/ggpubfigs)
+- [Paper: Steenwyk and Rokas (2021), Microbiology Resource Announcements](https://doi.org/10.1128/MRA.00871-21)
+- [The same palettes in Python: pypubfigs](https://github.com/JLSteenwyk/pypubfigs)
+- [Software metadata](https://jlsteenwyk.com/ggpubfigs/software.jsonld)

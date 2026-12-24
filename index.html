@@ -6,13 +6,15 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quick Start &mdash; ggpubfigs  documentation</title>
+<title>ggpubfigs — Colorblind-friendly ggplot2 themes and palettes</title>
+
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b745eb55" />
 
   
     <link rel="shortcut icon" href="_static/logo.png"/>
+    <link rel="canonical" href="https://jlsteenwyk.com/ggpubfigs/" />
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=5929fcd5"></script>
@@ -26,7 +28,30 @@
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="About" href="about/index.html" /> 
+    <link rel="next" title="About" href="about/index.html" />
+ 
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="help" type="text/plain" href="llms.txt" title="ggpubfigs documentation index">
+
+
+<meta name="description" content="ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.">
+<meta property="og:description" content="ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.">
+
+<meta property="og:title" content="ggpubfigs — Colorblind-friendly ggplot2 themes and palettes">
+<meta property="og:site_name" content="ggpubfigs">
+<meta property="og:url" content="https://jlsteenwyk.com/ggpubfigs/">
+<meta property="og:type" content="website">
+
+<meta property="og:image" content="https://jlsteenwyk.com/ggpubfigs/_static/img/logo.png">
+<meta property="og:image:alt" content="ggpubfigs logo">
+
+<meta name="twitter:card" content="summary">
+
+<link rel="describedby" type="application/ld+json" href="software.jsonld">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://jlsteenwyk.com/ggpubfigs/#software", "@type": ["SoftwareApplication", "SoftwareSourceCode"], "applicationCategory": "ScienceApplication", "citation": "https://doi.org/10.1128/MRA.00871-21", "codeRepository": "https://github.com/JLSteenwyk/ggpubfigs", "description": "ggpubfigs is an R package that extends ggplot2 with publication-ready themes and colorblind-friendly palettes. Install it from GitHub and try two examples.", "image": "https://jlsteenwyk.com/ggpubfigs/_static/img/logo.png", "isAccessibleForFree": true, "license": "https://github.com/JLSteenwyk/ggpubfigs/blob/master/LICENSE.md", "maintainer": {"@id": "https://jlsteenwyk.com/#person", "@type": "Person", "name": "Jacob L. Steenwyk", "url": "https://jlsteenwyk.com/"}, "name": "ggpubfigs", "programmingLanguage": "R", "url": "https://jlsteenwyk.com/ggpubfigs/"}</script>
+
+
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -53,7 +78,7 @@
 <li class="toctree-l1"><a class="reference internal" href="about/index.html">About</a></li>
 <li class="toctree-l1"><a class="reference internal" href="usage/index.html">Usage</a></li>
 <li class="toctree-l1"><a class="reference internal" href="change_log/index.html">Change log</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other_software/index.html">Other software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="other_software/index.html">Related tools for scientific figures</a></li>
 <li class="toctree-l1"><a class="reference internal" href="frequently_asked_questions/index.html">FAQ</a></li>
 </ul>
 
@@ -71,7 +96,7 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">Quick Start</li>
+      <li class="breadcrumb-item active">ggpubfigs</li>
       <li class="wy-breadcrumbs-aside">
       </li>
   </ul>
@@ -80,11 +105,14 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  <a class="reference external image-reference" href="https://jlsteenwyk.com/ggpubfigs"><img alt="_images/logo.png" class="align-center" src="_images/logo.png" style="width: 55%;" />
+  <section id="ggpubfigs">
+<h1>ggpubfigs<a class="headerlink" href="#ggpubfigs" title="Link to this heading"></a></h1>
+<a class="reference external image-reference" href="https://jlsteenwyk.com/ggpubfigs"><img alt="ggpubfigs logo" class="align-center" src="_images/logo.png" style="width: 55%;" />
 </a>
 <hr class="docutils" />
-<p>ggpubfigs is a ggplot2 extension that provides publication-ready themes and colorblind-friendly
-color palettes for the life sciences.</p>
+<p>ggpubfigs is a free, open-source R package that extends ggplot2 with publication-ready themes
+and colorblind-friendly color palettes for the life sciences. It includes 15 palettes with 3 to
+12 colors. See <a class="reference internal" href="usage/index.html"><span class="doc">every theme and palette</span></a> with example plots.</p>
 <p>If you found ggpubfigs useful, please cite <em>ggpubfigs: Colorblind-Friendly Color Palettes and
 ggplot2 Graphic System Extensions for Publication-Quality Scientific Figures</em>.
 Steenwyk &amp; Rokas. 2021, Microbiology Resource Announcements.
@@ -93,7 +121,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 <div class="line"><br /></div>
 </div>
 <section id="quick-start">
-<h1>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h1>
+<h2>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h2>
 <div class="line-block">
 <div class="line"><br /></div>
 </div>
@@ -114,7 +142,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 <span class="w">  </span><span class="nf">theme_big_simple</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="_images/ito_big_simple.png"><img alt="_images/ito_big_simple.png" class="align-center" src="_images/ito_big_simple.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="_images/ito_big_simple.png"><img alt="Bar chart using the ito_seven palette and theme_big_simple()" class="align-center" src="_images/ito_big_simple.png" style="width: 55%;" />
 </a>
 <hr class="docutils" />
 <div class="line-block">
@@ -127,7 +155,7 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 <span class="w">  </span><span class="nf">theme_big_grid</span><span class="p">()</span>
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="_images/bright_big_grid.png"><img alt="_images/bright_big_grid.png" class="align-center" src="_images/bright_big_grid.png" style="width: 55%;" />
+<a class="reference internal image-reference" href="_images/bright_big_grid.png"><img alt="Bar chart using the bright_seven palette and theme_big_grid()" class="align-center" src="_images/bright_big_grid.png" style="width: 55%;" />
 </a>
 <hr class="docutils" />
 <div class="line-block">
@@ -153,10 +181,18 @@ doi: <a class="reference external" href="https://journals.asm.org/doi/10.1128/MR
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="change_log/index.html">Change log</a></li>
-<li class="toctree-l1"><a class="reference internal" href="other_software/index.html">Other software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="frequently_asked_questions/index.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="other_software/index.html">Related tools for scientific figures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="frequently_asked_questions/index.html">FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="frequently_asked_questions/index.html#are-ggpubfigs-color-palettes-colorblind-friendly">Are ggpubfigs color palettes colorblind friendly?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="frequently_asked_questions/index.html#how-do-i-use-a-continuous-color-palette">How do I use a continuous color palette?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="frequently_asked_questions/index.html#can-i-submit-color-palettes-or-themes-to-be-incorporated-into-ggpubfigs">Can I submit color palettes or themes to be incorporated into ggpubfigs?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="frequently_asked_questions/index.html#how-do-i-customize-a-ggpubfigs-theme-further">How do I customize a ggpubfigs theme further?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="frequently_asked_questions/index.html#i-am-having-trouble-installing-ggpubfigs-what-should-i-do">I am having trouble installing ggpubfigs, what should I do?</a></li>
+</ul>
+</li>
 </ul>
 </div>
+</section>
 </section>
 
 
